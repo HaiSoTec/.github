@@ -18,11 +18,11 @@
 
 ### ✨ Warum HaiSoTec?
 
-- ✅ **Maximale Flexibilität** – Integration beliebiger Bestandssysteme (ERP, CRM, Enterprise Software)
-- ✅ **Erfahrenes Expertenteam** – Langjährige Expertise in Softwareentwicklung und IT-Beratung
-- ✅ **Moderne Technologien** – Einsatz neuester Technologien und Best Practices
-- ✅ **Kundenorientiert** – Enge Zusammenarbeit und partnerschaftlicher Ansatz
-- ✅ **Sichere Implementierung** – IT-Sicherheit nach aktuellen Standards
+✅ **Maximale Flexibilität** – Integration beliebiger Bestandssysteme (ERP, CRM, Enterprise Software)<br>
+✅ **Erfahrenes Expertenteam** – Langjährige Expertise in Softwareentwicklung und IT-Beratung<br>
+✅ **Moderne Technologien** – Einsatz neuester Technologien und Best Practices<br>
+✅ **Kundenorientiert** – Enge Zusammenarbeit und partnerschaftlicher Ansatz<br>
+✅ **Sichere Implementierung** – IT-Sicherheit nach aktuellen Standards
 
 ---
 
@@ -32,55 +32,55 @@
 Moderne, responsive Websites mit neuesten Technologien – für optimale Benutzererfahrung auf allen Geräten.
 
 **Unsere Expertise:**
-- 🔹 Responsive Webdesign & Progressive Web Apps
-- 🔹 E-Commerce & Portallösungen
-- 🔹 Performance-Optimierung & SEO
-- 🔹 Barrierefreie Web-Anwendungen
+🔹 Responsive Webdesign & Progressive Web Apps<br>
+🔹 E-Commerce & Portallösungen<br>
+🔹 Performance-Optimierung & SEO<br>
+🔹 Barrierefreie Web-Anwendungen
 
 ### 💻 Individuelle Softwarelösungen
 Maßgeschneiderte Software, die exakt auf Ihre spezifischen Geschäftsanforderungen zugeschnitten ist.
 
 **Was wir entwickeln:**
-- 🔹 Enterprise-Anwendungen & Business-Software
-- 🔹 Workflow-Management-Systeme
-- 🔹 ERP/CRM-Integration & Datensynchronisation
-- 🔹 API-Entwicklung & Schnittstellenanbindung
+🔹 Enterprise-Anwendungen & Business-Software<br>
+🔹 Workflow-Management-Systeme<br>
+🔹 ERP/CRM-Integration & Datensynchronisation<br>
+🔹 API-Entwicklung & Schnittstellenanbindung
 
 ### ⚙️ Automatisierung
 Effiziente Skripte und Prozessautomatisierung zur Steigerung Ihrer Produktivität.
 
 **Unsere Leistungen:**
-- 🔹 Prozessautomatisierung & Workflow-Optimierung
-- 🔹 Automatisierte Datenmigration & -synchronisation
-- 🔹 Recurring Tasks & Zeitgesteuerte Prozesse
-- 🔹 Integration verschiedener Systeme
+🔹 Prozessautomatisierung & Workflow-Optimierung<br>
+🔹 Automatisierte Datenmigration & -synchronisation<br>
+🔹 Recurring Tasks & Zeitgesteuerte Prozesse<br>
+🔹 Integration verschiedener Systeme
 
 ### ☁️ Cloud-Services
 Skalierbare Cloud-Lösungen für Unternehmen – flexibel, sicher und zukunftsorientiert.
 
 **Cloud-Expertise:**
-- 🔹 Google Cloud Platform (GCP) Implementierung
-- 🔹 Firebase & Firestore Lösungen
-- 🔹 Cloud-Migration & Architektur
-- 🔹 Serverless Computing
+🔹 Google Cloud Platform (GCP) Implementierung<br>
+🔹 Firebase & Firestore Lösungen<br>
+🔹 Cloud-Migration & Architektur<br>
+🔹 Serverless Computing
 
 ### 🔒 IT-Sicherheit
 Sichere Implementierungen nach aktuellen Standards zum Schutz Ihrer Daten und Systeme.
 
 **Sicherheitsmaßnahmen:**
-- 🔹 Verschlüsselte Datenspeicherung
-- 🔹 Rollenbasierte Zugriffskontrolle
-- 🔹 Security Audits & Penetrationstests
-- 🔹 Compliance & Datenschutz (DSGVO)
+🔹 Verschlüsselte Datenspeicherung<br>
+🔹 Rollenbasierte Zugriffskontrolle<br>
+🔹 Security Audits & Penetrationstests<br>
+🔹 Compliance & Datenschutz (DSGVO)
 
 ### 🎓 IT-Beratung
 Expertenberatung für Ihre IT-Projekte – von der Konzeption bis zur erfolgreichen Umsetzung.
 
 **Beratungsschwerpunkte:**
-- 🔹 IT-Strategie & Technologie-Evaluierung
-- 🔹 Architektur-Beratung & Best Practices
-- 🔹 Projektplanung & Umsetzungsbegleitung
-- 🔹 Performance-Optimierung & Skalierung
+🔹 IT-Strategie & Technologie-Evaluierung<br>
+🔹 Architektur-Beratung & Best Practices<br>
+🔹 Projektplanung & Umsetzungsbegleitung<br>
+🔹 Performance-Optimierung & Skalierung
 
 ---
 
@@ -90,14 +90,14 @@ Unser **Enterprise Ticket System** ist eine umfassende Lösung für professionel
 
 ### 🎯 Hauptfunktionen
 
-- ✨ **Vollständiger Ticket-Lifecycle** – Von Erstellung bis Abschluss mit intelligenter Zuweisungslogik
-- 👥 **Erweiterte Berechtigungen** – 22+ Berechtigungstypen für granulare Zugriffskontrolle
-- ⏱️ **Integriertes Zeiterfassung** – Mit direkter SAP-Synchronisation
-- 🔄 **Wiederkehrende Tickets** – Automatisierung für regelmäßige Aufgaben
-- 📊 **Projektmanagement** – Umfassende Projektverwaltungsfunktionen
-- 🔗 **SAP Business One Integration** – Direkter Zugriff auf SAP-Daten, Verknüpfung mit Aufträgen & Kunden
-- 📧 **Microsoft 365 Integration** – Automatisierte E-Mail-Benachrichtigungen
-- 🔐 **Enterprise-Sicherheit** – Verschlüsselte Datenspeicherung nach höchsten Standards
+✨ **Vollständiger Ticket-Lifecycle** – Von Erstellung bis Abschluss mit intelligenter Zuweisungslogik<br>
+👥 **Erweiterte Berechtigungen** – 22+ Berechtigungstypen für granulare Zugriffskontrolle<br>
+⏱️ **Integriertes Zeiterfassung** – Mit direkter SAP-Synchronisation<br>
+🔄 **Wiederkehrende Tickets** – Automatisierung für regelmäßige Aufgaben<br>
+📊 **Projektmanagement** – Umfassende Projektverwaltungsfunktionen<br>
+🔗 **SAP Business One Integration** – Direkter Zugriff auf SAP-Daten, Verknüpfung mit Aufträgen & Kunden<br>
+📧 **Microsoft 365 Integration** – Automatisierte E-Mail-Benachrichtigungen<br>
+🔐 **Enterprise-Sicherheit** – Verschlüsselte Datenspeicherung nach höchsten Standards
 
 ### 💼 Ideal für:
 
