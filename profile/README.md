@@ -32,6 +32,7 @@
 Moderne, responsive Websites mit neuesten Technologien – für optimale Benutzererfahrung auf allen Geräten.
 
 **Unsere Expertise:**
+
 🔹 Responsive Webdesign & Progressive Web Apps<br>
 🔹 E-Commerce & Portallösungen<br>
 🔹 Performance-Optimierung & SEO<br>
@@ -41,6 +42,7 @@ Moderne, responsive Websites mit neuesten Technologien – für optimale Benutze
 Maßgeschneiderte Software, die exakt auf Ihre spezifischen Geschäftsanforderungen zugeschnitten ist.
 
 **Was wir entwickeln:**
+
 🔹 Enterprise-Anwendungen & Business-Software<br>
 🔹 Workflow-Management-Systeme<br>
 🔹 ERP/CRM-Integration & Datensynchronisation<br>
@@ -50,6 +52,7 @@ Maßgeschneiderte Software, die exakt auf Ihre spezifischen Geschäftsanforderun
 Effiziente Skripte und Prozessautomatisierung zur Steigerung Ihrer Produktivität.
 
 **Unsere Leistungen:**
+
 🔹 Prozessautomatisierung & Workflow-Optimierung<br>
 🔹 Automatisierte Datenmigration & -synchronisation<br>
 🔹 Recurring Tasks & Zeitgesteuerte Prozesse<br>
@@ -59,6 +62,7 @@ Effiziente Skripte und Prozessautomatisierung zur Steigerung Ihrer Produktivitä
 Skalierbare Cloud-Lösungen für Unternehmen – flexibel, sicher und zukunftsorientiert.
 
 **Cloud-Expertise:**
+
 🔹 Google Cloud Platform (GCP) Implementierung<br>
 🔹 Firebase & Firestore Lösungen<br>
 🔹 Cloud-Migration & Architektur<br>
@@ -68,6 +72,7 @@ Skalierbare Cloud-Lösungen für Unternehmen – flexibel, sicher und zukunftsor
 Sichere Implementierungen nach aktuellen Standards zum Schutz Ihrer Daten und Systeme.
 
 **Sicherheitsmaßnahmen:**
+
 🔹 Verschlüsselte Datenspeicherung<br>
 🔹 Rollenbasierte Zugriffskontrolle<br>
 🔹 Security Audits & Penetrationstests<br>
@@ -77,6 +82,7 @@ Sichere Implementierungen nach aktuellen Standards zum Schutz Ihrer Daten und Sy
 Expertenberatung für Ihre IT-Projekte – von der Konzeption bis zur erfolgreichen Umsetzung.
 
 **Beratungsschwerpunkte:**
+
 🔹 IT-Strategie & Technologie-Evaluierung<br>
 🔹 Architektur-Beratung & Best Practices<br>
 🔹 Projektplanung & Umsetzungsbegleitung<br>
